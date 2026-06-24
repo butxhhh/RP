@@ -1,5 +1,10 @@
-
 {
-  "name":"timmons-city-server",
-  "version":"0.1.0"
+  "name": "timmons-city-server",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  }
 }
